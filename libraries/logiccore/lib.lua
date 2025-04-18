@@ -42,7 +42,7 @@ lib.LOGIC_GATE_IDS = {
     [3] = "nand",
     [7] = "xor",
     [8] = "xnor",
-    -- [9] = "not",
+    [9] = "not",
 }
 
 ---@param world World

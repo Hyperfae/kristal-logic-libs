@@ -56,12 +56,12 @@
   </object>
  </objectgroup>
  <objectgroup id="12" name="objects_below">
-  <object id="18" name="button" x="320" y="160" width="40" height="40">
+  <object id="18" name="button" x="300" y="160" width="40" height="40">
    <properties>
     <property name="output" type="object" value="12"/>
    </properties>
   </object>
-  <object id="19" name="button" x="360" y="160" width="40" height="40">
+  <object id="19" name="button" x="340" y="160" width="40" height="40">
    <properties>
     <property name="output" type="object" value="12"/>
    </properties>
