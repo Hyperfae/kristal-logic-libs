@@ -242,7 +242,7 @@ return {
           rotation = 0,
           visible = true,
           properties = {
-            ["output"] = { id = 12 }
+            ["output"] = { id = 13 }
           }
         },
         {
@@ -358,14 +358,16 @@ return {
           name = "",
           type = "",
           shape = "rectangle",
-          x = 160,
-          y = 200,
+          x = 240,
+          y = 120,
           width = 40,
           height = 40,
           rotation = 0,
           gid = 50,
           visible = true,
-          properties = {}
+          properties = {
+            ["output"] = { id = 12 }
+          }
         }
       }
     }

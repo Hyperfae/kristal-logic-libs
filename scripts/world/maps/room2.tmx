@@ -58,7 +58,7 @@
  <objectgroup id="12" name="objects_below">
   <object id="18" name="button" x="300" y="160" width="40" height="40">
    <properties>
-    <property name="output" type="object" value="12"/>
+    <property name="output" type="object" value="13"/>
    </properties>
   </object>
   <object id="19" name="button" x="340" y="160" width="40" height="40">
@@ -88,6 +88,10 @@
     <property name="output" type="object" value="14"/>
    </properties>
   </object>
-  <object id="13" gid="50" x="160" y="200" width="40" height="40"/>
+  <object id="13" gid="50" x="240" y="120" width="40" height="40">
+   <properties>
+    <property name="output" type="object" value="12"/>
+   </properties>
+  </object>
  </objectgroup>
 </map>
